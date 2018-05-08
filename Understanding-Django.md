@@ -20,5 +20,5 @@ This project involves in some high level use and APIs of Django. In order to und
 * [Views: View Function](https://docs.djangoproject.com/en/2.0/topics/http/views/)
 * [Form Component](https://docs.djangoproject.com/en/2.0/topics/forms/)
 
-Other packages dependencies knowledge and will be introduced in their sections.
+Other packages dependencies and knowledge will be introduced in their sections.
 
